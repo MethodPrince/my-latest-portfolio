@@ -3,6 +3,16 @@ import profilePhoto from './img_8594.jpg';
 
 const projects = [
   {
+    title: 'Bushbuckridge Community Connect',
+    type: 'Full-Stack Community Issue Reporting Platform',
+    challenge: 'Residents need a locally relevant way to report community problems, share evidence and location details, and track progress; administrators also need tools to manage reports and access.',
+    solution: 'Built a deployed, working full-stack application using a React.js and Vite frontend, Python FastAPI backend, and PostgreSQL database. Residents can register and log in, submit reports with photographs and map-based locations, receive unique reference numbers, view report history, and follow status updates. Administrators manage reports and verify localities, while a Super Administrator manages administrator roles.',
+    impact: 'Designed as a simpler, more interactive solution focused on Bushbuckridge than broader services such as CityMenderSA, GovChat, and municipal online reporting platforms. It supports localities, map-based reporting, photographs, and visible report status history.',
+    stack: ['React.js', 'Vite', 'Python', 'FastAPI', 'PostgreSQL', 'Netlify'],
+    link: 'https://bushbuckridge-community-connect.netlify.app/',
+    linkText: 'Visit live app'
+  },
+  {
     title: 'CodeDojo Arcade',
     type: 'Gamified AI-Assisted Learning Platform',
     challenge: 'First-year students can get stuck learning programming without someone available to help right away.',
@@ -236,7 +246,7 @@ function App() {
           </div>
           <div className="metrics-grid">
             <div>
-              <p className="metric-value">8+</p>
+              <p className="metric-value">10+</p>
               <p className="metric-label">Projects Delivered</p>
             </div>
             <div>
@@ -269,7 +279,7 @@ function App() {
           </article>
           <article>
             <h3>Current Focus</h3>
-            <p>React, Node.js, MongoDB, and smarter user experiences for education and business systems.</p>
+            <p>FastAPI, React, Node.js, MongoDB, and production deployments on Render and Netlify.</p>
           </article>
         </div>
       </section>
@@ -279,9 +289,10 @@ function App() {
         <div className="skills-grid">
           <div className="skill-block"><h3>Programming Languages</h3><p>JavaScript, Python, Java, PHP</p></div>
           <div className="skill-block"><h3>Frontend</h3><p>React, JavaScript, HTML, CSS</p></div>
-          <div className="skill-block"><h3>Backend</h3><p>Node.js, Express, REST APIs</p></div>
-          <div className="skill-block"><h3>Data</h3><p>MongoDB, SQL, Data Modeling</p></div>
+          <div className="skill-block"><h3>Backend</h3><p>FastAPI, Node.js, Express, REST APIs</p></div>
+          <div className="skill-block"><h3>Data</h3><p>MongoDB, PostgreSQL, SQL, Data Modeling</p></div>
           <div className="skill-block"><h3>Mobile</h3><p>React Native, Responsive UX</p></div>
+          <div className="skill-block"><h3>Deployment</h3><p>Render, Netlify</p></div>
           <div className="skill-block"><h3>Tools</h3><p>Git, GitHub, VS Code</p></div>
           <div className="skill-block"><h3>Professional</h3><p>Team Collaboration, Communication, Problem Solving</p></div>
         </div>
